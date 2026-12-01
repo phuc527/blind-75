@@ -24,7 +24,6 @@ const {
 } = require("../_helpers");
 
 function containsDuplicate(nums) {
-  // code của m ở đây
   const set = new Set();
   for (const num of nums) {
     if (set.has(num)) {
