@@ -10,7 +10,7 @@
 
 - [x] T3 01/12 · #1 [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
 - [x] T4 02/12 · #2 [Valid Anagram](https://leetcode.com/problems/valid-anagram/)
-- [ ] T5 03/12 · #3 [Two Sum](https://leetcode.com/problems/two-sum/)
+- [x] T5 03/12 · #3 [Two Sum](https://leetcode.com/problems/two-sum/)
 - [ ] T6 04/12 · #4 [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
 - [ ] T7 05/12 · #5 [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 - [ ] CN 06/12 · #6 [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
