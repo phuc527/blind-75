@@ -24,7 +24,15 @@ const {
 } = require("../_helpers");
 
 function topKFrequent(nums, k) {
-  // code của m ở đây
+  const freq = {};
+  for (const num of nums) {
+    freq[num] = (freq[num] || 0) + 1;
+  }
+
+  const entries = Object.entries(freq);
+  entries.sort((a, b) => b[1] - a[1]);
+
+  return entries.slice(0, k).map(([num]) => parseInt(num));
 }
 
 // ---- Tests ----
