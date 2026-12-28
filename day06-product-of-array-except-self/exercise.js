@@ -24,7 +24,19 @@ const {
 } = require("../_helpers");
 
 function productExceptSelf(nums) {
-  // code của m ở đây
+  const n = nums.length;
+  const res = new Array(n).fill(1);
+  let left = 1;
+  for (let i = 0; i < n; i++) {
+    res[i] = left; // tích các số bên trái i
+    left *= nums[i];
+  }
+  let right = 1;
+  for (let i = n - 1; i >= 0; i--) {
+    res[i] *= right; // nhân thêm tích các số bên phải i
+    right *= nums[i];
+  }
+  return res;
 }
 
 // ---- Tests ----

@@ -13,7 +13,7 @@
 - [x] T5 03/12 · #3 [Two Sum](https://leetcode.com/problems/two-sum/)
 - [x] T6 04/12 · #4 [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
 - [x] T7 05/12 · #5 [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-- [ ] CN 06/12 · #6 [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
+- [x] CN 06/12 · #6 [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
 - [ ] CN 06/12 · #7 [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/)\* ([LintCode 659](https://www.lintcode.com/problem/659/))
 
 ## Tuần 2 · Hashing, Two Pointers, Sliding Window (7/12 – 13/12)
