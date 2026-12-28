@@ -25,11 +25,20 @@ const {
 } = require("../_helpers");
 
 function encode(strs) {
-  // code của m ở đây
+  // mỗi chuỗi -> "độ dài#nội dung"
+  return strs.map((str) => str.length + "#" + str).join("");
 }
 
 function decode(s) {
-  // code của m ở đây
+  const res = [];
+  let i = 0;
+  while (i < s.length) {
+    const j = s.indexOf("#", i); // dấu # đầu tiên sau i = hết phần độ dài
+    const len = Number(s.slice(i, j));
+    res.push(s.slice(j + 1, j + 1 + len)); // cắt đúng len ký tự
+    i = j + 1 + len; // nhảy tới chuỗi kế tiếp
+  }
+  return res;
 }
 
 // ---- Tests ----
